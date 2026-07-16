@@ -70,12 +70,12 @@ export default function AboutPage() {
             <div className="mt-8 space-y-5 text-ink-500 dark:text-ink-300">
               <p>
                 Youthin Production started in 2017 as two photographers shooting weddings out of
-                a shared apartment. What kept clients coming back wasn't the gear — it was the
+                a shared apartment. What kept Clients coming back wasn&apos;t the goal
                 instinct for the moment nobody asked us to capture.
               </p>
               <p>
                 Today we run full production crews across photography, video and aerial work,
-                but the instinct hasn't changed. We still shoot for the frame that makes someone
+                but the instinct hasn&apos;t changed. We still shoot for the frame that makes someone
                 stop scrolling, or cry a little at their own wedding film.
               </p>
             </div>
@@ -95,7 +95,7 @@ export default function AboutPage() {
             <Reveal delay={0.1} className="rounded-3xl border border-ink-200/60 bg-white/70 p-10 dark:border-white/10 dark:bg-white/[0.04]">
               <span className="font-mono text-xs uppercase tracking-widest2 text-coral">Vision</span>
               <p className="mt-4 font-display text-2xl font-medium leading-snug">
-                To be the studio the region's most ambitious brands and couples call first.
+                To be the studio the reason&apos;s  most ambitious brands and couples call first.
               </p>
             </Reveal>
           </div>

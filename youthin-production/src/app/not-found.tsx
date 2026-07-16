@@ -9,7 +9,7 @@ export default function NotFound() {
         <span className="text-gradient">Cut.</span>
       </h1>
       <p className="mt-6 max-w-md text-white/60">
-        This frame didn't make the final edit. The page you're looking for doesn't exist or has moved.
+        The page you&apos;re looking for doesn&apos;t exist or has moved.
       </p>
       <Link
         href="/"
