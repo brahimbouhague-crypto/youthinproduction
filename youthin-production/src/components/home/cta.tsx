@@ -10,7 +10,7 @@ export function CTA() {
       <div className="relative mx-auto max-w-4xl px-6 text-center lg:px-10">
         <Reveal>
           <span className="font-mono text-xs uppercase tracking-widest2 text-coral">
-            Let's Make Something
+            Let&apos;s Make Something
           </span>
         </Reveal>
         <Reveal delay={0.1}>
@@ -20,7 +20,7 @@ export function CTA() {
         </Reveal>
         <Reveal delay={0.2}>
           <p className="mx-auto mt-6 max-w-lg text-white/60">
-            Tell us the date, the vision, and the deadline. We'll handle the rest — from first
+            Tell us the date, the vision, and the deadline.We&apos;ll handle the rest — from first
             call to final delivery.
           </p>
         </Reveal>

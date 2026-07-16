@@ -52,7 +52,7 @@ export default function ServicesPage() {
           <div className="flex flex-col items-center justify-between gap-6 rounded-3xl bg-brand-gradient p-10 text-white sm:flex-row">
             <div>
               <h3 className="font-display text-2xl font-semibold sm:text-3xl">Not sure what you need?</h3>
-              <p className="mt-2 text-white/85">Tell us the project — we'll put the right crew together.</p>
+              <p className="mt-2 text-white/85">Tell us the project — We&apos;ll put the right crew together.</p>
             </div>
             <Link
               href="/contact"
